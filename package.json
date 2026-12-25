@@ -1,0 +1,22 @@
+{
+  "name": "slowtripmap-mcp",
+  "version": "1.0.0",
+  "description": "慢遊地圖上架工具：把電腦裡的旅行照片與說明交給 AI 整理上架（MCP）",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "slowtripmap-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "exif-reader": "2.0.3",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  }
+}
